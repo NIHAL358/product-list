@@ -11,3 +11,23 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+
+
+
+/* --- Bottom Copyright Bar --- */
+.footer-bottom {
+    text-align: center;
+    padding: 15px 0;
+    border-top: 1px solid #555; /* Separates the copyright line */
+    font-size: 14px;
+    background-color: #353333; /* Slightly darker bar */
+    color: white;
+}
+.navbar-2{
+
+  gap:100px;
+  font-weight: 700;
+ 
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
